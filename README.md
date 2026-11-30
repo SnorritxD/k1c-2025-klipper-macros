@@ -295,5 +295,5 @@ Compatibility with other Creality printers, board revisions or firmware versions
 
 This repository contains a K1C (2025)-specific collection of Klipper configuration, macros and hardware settings maintained in this repository. It is an independent community project and is not an official Creality release.
 
-There is currently no LICENSE file in this repository. No open-source license is granted for the original configuration files, macros or documentation. Any third-party components or files retain their own copyright and license terms; this README does not relicense them.
+Original configuration, macro, installer and documentation files authored for this repository are licensed under the MIT License; see [LICENSE](LICENSE). This license does not relicense third-party or vendor-origin material, which remains under its own copyright and license terms.
 
